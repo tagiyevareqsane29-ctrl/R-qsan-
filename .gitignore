@@ -1,0 +1,17 @@
+# Fərdi data faylları GitHub-a YÜKLƏNMİR (tapşırıq tələbi)
+trips_*/
+zones_*.csv
+lake/
+
+# Python / Spark artefaktları
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+spark-warehouse/
+derby.log
+metastore_db/
+*.crc
+PUSH_TO_GITHUB.ps1
